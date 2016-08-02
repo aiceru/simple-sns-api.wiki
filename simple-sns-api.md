@@ -1,0 +1,11 @@
+### REST API Design
+
+|Resources|POST|GET|PUT|DELETE|
+|---------|----|---|---|------|
+|`/users`|새로운 user를 생성|전체 user목록을 리턴|ERR|ERR|
+|`/users/{id}`|ERR|유저{id} 정보를 리턴|유저{id}정보를 업데이트|유저{id}를 삭제 (포스트도 같이 삭제)|
+|`/users/{id}/timeline`|ERR|유저{id}의 타임라인 포스트 목록을 리턴|ERR|ERR|
+|`/users/{id}/posts`|새로운 포스트를 생성|유저{id}의 모든 포스트 목록을 리턴|ERR|ERR|
+|`/users/{id}/posts/{postid}`|ERR|유저{id}의 포스트{postid} 정보를 리턴|유저{id}의 특정 포스트{postid} 업데이트|유저{id}의 특정 포스트{postid} 삭제|
+|`/users/{id}/followers`|ERR|유저{id}의 팔로워 목록을 리턴|user{id} 에 새로운 팔로워를 추가|user{id} 의 팔로워를 삭제|
+|`/users/{id}/followings`|ERR|유저{id}의 팔로잉 목록을 리턴|user{id} 에 새로운 팔로잉을 추가|user{id} 의 팔로잉 삭제|
