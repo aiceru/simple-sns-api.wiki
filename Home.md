@@ -1,1 +1,2 @@
-Welcome to the simple-sns-api wiki!
+# Simple SNS API wiki page
+- [API Design](
