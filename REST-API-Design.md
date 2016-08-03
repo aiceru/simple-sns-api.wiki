@@ -1,6 +1,6 @@
 ### REST API Design
 - Use Case
-
+![use case](https://github.com/aiceru/simple-sns-api/blob/master/UseCase.png)
 
 |Resources|Method|Definition|
 |--------|----|-----|
