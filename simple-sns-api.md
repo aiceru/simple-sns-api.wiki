@@ -1,4 +1,6 @@
 ### REST API Design
+- Use Case
+
 
 |Resources|Method|Definition|
 |--------|----|-----|
