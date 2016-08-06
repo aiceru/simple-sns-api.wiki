@@ -2,33 +2,23 @@
 - Use Case
 ![use case](https://github.com/aiceru/simple-sns-api/blob/master/UseCase.png)
 
-|Resources|Method|Definition|
-|--------|----|-----|
-|/users|POST|새로운 user를 생성|
-||GET|전체 user목록을 리턴|
-||PUT|ERR|
-||DELETE|ERR|
-|/users/{id}|POST|ERR|
-||GET|유저{id} 정보를 리턴|
-||PUT|유저{id}정보를 업데이트|
-||DELETE|유저{id}를 삭제 (포스트도 같이 삭제)|
-|/users/{id}/timeline|POST|ERR|
-||GET|유저{id}의 타임라인 포스트 목록을 리턴|
-||PUT|ERR|
-||DELETE|ERR|
-|/users/{id}/posts|POST|새로운 포스트를 생성|
-||GET|유저{id}의 모든 포스트 목록을 리턴|
-||PUT|ERR|
-||DELETE|ERR|
-|/users/{id}/posts/{postid}|POST|ERR|
-||GET|유저{id}의 포스트{postid} 정보를 리턴|
-||PUT|유저{id}의 특정 포스트{postid} 업데이트|
-||DELETE|유저{id}의 특정 포스트{postid} 삭제|
-|/users/{id}/followers|POST|ERR|
-||GET|유저{id}의 팔로워 목록을 리턴|
-||PUT|user{id} 에 새로운 팔로워를 추가|
-||DELETE|user{id} 의 팔로워를 삭제|
-|/users/{id}/followings|POST|ERR|
-||GET|유저{id}의 팔로잉 목록을 리턴|
-||PUT|user{id} 에 새로운 팔로잉을 추가|
-||DELETE|user{id} 의 팔로잉 삭제|
+|Resources|Method|Definition|Search|Paging|
+|--------|----|-----|---|---|
+|/users|POST|새로운 User 를 생성한다.|||
+||GET|전체 User 리스트를 요청한다.|?q=name%3d{name}|?offset={offset}&limit={limit}|
+|/users/{userId}|GET|특정 User 의 정보를 요청한다.|||
+||PUT|User 정보를 수정한다.|||
+||DELETE|User 정보를 삭제한다. (해당 User 의 Post 들도 모두 함께 삭제함)|||
+|/users/{userId}/followers|GET|User 의 follower 리스트를 요청한다.||?offset={offset}&limit={limit}|
+||PUT|새로운 follower 를 추가한다.|||
+|/users/{userId}/followers/{targetId}|DELETE|User 의 follower 목록에서 삭제(unfollow)한다.|||
+|/users/{userId}/followings|GET|User 의 following 리스트를 요청한다.|?offset={offset}&limit={limit}||
+||PUT|새로운 following 을 추가한다.|||
+|/users/{userId}/followings/{targetId}|DELETE|User 의 following 목록에서 삭제(unfollow)한다.|||
+|/users/{userId}/timeline|GET|User 의 타임라인에 표시할 Post 리스트를 요청한다.||?offset={offset}&limit={limit}|
+|/users/{userid}/posts|POST|새로운 Post 를 생성한다.|||
+||GET|User 의 모든 Post 리스트를 요청한다.||?offset={offset}&limit={limit}|
+|/posts|GET|전체 Post 리스트를 요청한다.||?offset={offset}&limit={limit}|
+|/posts/{postId}|GET|특정 Post 의 정보를 요청한다.|||
+||PUT|Post 정보를 수정한다.|||
+||DELETE|Post 정보를 삭제한다.|||
