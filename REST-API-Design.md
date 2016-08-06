@@ -12,7 +12,7 @@
 |/users/{userId}/followers|GET|User 의 follower 리스트를 요청한다.||O|
 ||PUT|새로운 follower 를 추가한다.|||
 |/users/{userId}/followers/{targetId}|DELETE|User 의 follower 목록에서 삭제(unfollow)한다.|||
-|/users/{userId}/followings|GET|User 의 following 리스트를 요청한다.|O||
+|/users/{userId}/followings|GET|User 의 following 리스트를 요청한다.||O|
 ||PUT|새로운 following 을 추가한다.|||
 |/users/{userId}/followings/{targetId}|DELETE|User 의 following 목록에서 삭제(unfollow)한다.|||
 |/users/{userId}/timeline|GET|User 의 타임라인에 표시할 Post 리스트를 요청한다.||O|
